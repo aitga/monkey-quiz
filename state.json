@@ -1,11 +1,11 @@
 {
-  "next_number": 67,
+  "next_number": 69,
   "country": "UK",
   "week_started": "2026-11-24",
   "used": {
     "Morocco": 14,
     "USA": 14,
     "Canada": 14,
-    "UK": 12
+    "UK": 14
   }
 }
