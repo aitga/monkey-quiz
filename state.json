@@ -1,11 +1,12 @@
 {
-  "next_number": 69,
-  "country": "UK",
-  "week_started": "2026-11-24",
+  "next_number": 71,
+  "country": "Australia",
+  "week_started": "2026-12-01",
   "used": {
     "Morocco": 14,
     "USA": 14,
     "Canada": 14,
-    "UK": 14
+    "UK": 14,
+    "Australia": 2
   }
 }
