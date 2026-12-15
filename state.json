@@ -1,13 +1,14 @@
 {
-  "next_number": 95,
-  "country": "Ireland",
-  "week_started": "2026-12-08",
+  "next_number": 97,
+  "country": "New Zealand",
+  "week_started": "2026-12-15",
   "used": {
     "Morocco": 14,
     "USA": 14,
     "Canada": 14,
     "UK": 14,
     "Australia": 12,
-    "Ireland": 14
+    "Ireland": 14,
+    "New Zealand": 2
   }
 }
