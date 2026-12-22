@@ -1,7 +1,7 @@
 {
-  "next_number": 109,
-  "country": "New Zealand",
-  "week_started": "2026-12-15",
+  "next_number": 111,
+  "country": "Jamaica",
+  "week_started": "2026-12-22",
   "used": {
     "Morocco": 14,
     "USA": 14,
@@ -9,6 +9,7 @@
     "UK": 14,
     "Australia": 12,
     "Ireland": 14,
-    "New Zealand": 14
+    "New Zealand": 14,
+    "Jamaica": 2
   }
 }
