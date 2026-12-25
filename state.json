@@ -1,5 +1,5 @@
 {
-  "next_number": 115,
+  "next_number": 117,
   "country": "Jamaica",
   "week_started": "2026-12-22",
   "used": {
@@ -10,6 +10,6 @@
     "Australia": 12,
     "Ireland": 14,
     "New Zealand": 14,
-    "Jamaica": 6
+    "Jamaica": 8
   }
 }
